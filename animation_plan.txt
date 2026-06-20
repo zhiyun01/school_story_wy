@@ -1,0 +1,82 @@
+Subject Awake - Frame Animation Plan
+
+Target format:
+- MP4
+- 1280x720
+- Silent, with short caption cards
+- Limited frame-by-frame animation at roughly 8 fps
+- Style: polished 2D animated school sci-fi, matching the generated character sheets
+
+Important character rules:
+- William wears a blue hoodie over a white shirt, dark jeans, gray sneakers.
+- William is a white fifth-grade boy with normal light brown side-part hair.
+- Jordan wears a red jacket.
+- Maya wears a lavender sweatshirt and teal skirt over leggings.
+- Mr. Reyes wears glasses, a sage-green shirt, and dark slacks.
+- Agents wear dark tactical uniforms and masks.
+- The Organization Director wears a navy blazer and white blouse.
+
+Shot list:
+
+1. Classroom Quiet
+William sits in science class. The room feels normal, then the lights dim slightly.
+Frame action: slight camera push, students still normal, William notices silence.
+
+2. Mr. Reyes Freezes
+Mr. Reyes stops at the whiteboard with marker raised. Jordan and Maya begin freezing.
+Frame action: blue pulse grows across the room, classmates lock in place.
+
+3. William Is Awake
+William pushes back from his desk, shocked, while the blue pulse passes over him.
+Frame action: William rises, desk/chair motion, pulse crosses frame.
+
+4. Frozen Hallway
+William runs into a hallway filled with frozen students.
+Frame action: William moves through still hallway, papers hang in air.
+
+5. Agents Arrive
+Black vans outside. Agents enter through the school doors.
+Frame action: agents step in, William backs away.
+
+6. Cafeteria Hide
+William crouches behind tables as agents search.
+Frame action: agents scan, William ducks lower.
+
+7. Tray Distraction
+William throws a tray. Agents turn toward the crash.
+Frame action: tray arcs across frame, agents react.
+
+8. Gym Run
+William runs across the frozen gym while agents enter from the bleachers.
+Frame action: running motion, frozen basketball players in background.
+
+9. Catwalk Escape
+William climbs the ladder to the auditorium catwalk as a blue beam hits below him.
+Frame action: climb, hand slip, pull up, beam flash.
+
+10. Science Wing
+William reaches the glowing science wing doors.
+Frame action: blue light pulses through door windows, William steps in.
+
+11. Lab Reveal
+William sees the neural pause machine and the Organization Director on screen.
+Frame action: machine core pulses, monitor flickers on.
+
+12. Machine Fight
+Agents enter. William throws a stool, dives for the cables, and sparks fly.
+Frame action: quick action cuts, cable pull, machine spark.
+
+13. Final Pull
+William struggles against the freezing pulse and pulls the emergency handle.
+Frame action: his hand twitches, he lunges, grabs handle, blue flash fills screen.
+
+14. School Wakes
+Students gasp awake. The lab is dark. Agents are gone.
+Frame action: lights return, papers fall, William breathes on the floor.
+
+15. Locker Note
+The next morning, William opens his locker and a note falls.
+Frame action: note drops to the floor, William looks down, final caption.
+
+Final caption:
+"You were not the first one awake."

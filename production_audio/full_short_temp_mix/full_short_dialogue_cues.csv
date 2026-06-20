@@ -1,0 +1,63 @@
+line_id,start_time,character,voice,rate,text
+FS01_MR_001,00:04.0,Mr. Reyes,Daniel,178,Energy does not disappear. It changes form. So if we track where it goes-
+FS01_WI_001,00:15.4,William,Junior,185,Did anyone else hear that?
+FS01_JO_001,00:19.3,Jordan,Eddy (English (US)),190,Hear what? Your brain loading?
+FS01_MA_001,00:21.9,Maya,Sandy (English (US)),185,Wait. No, he's right.
+FS01_WI_002,00:25.0,William,Junior,180,Mr. Reyes?
+FS01_JO_002,00:27.2,Jordan,Eddy (English (US)),185,Okay. That's not funny.
+FS02_MA_001,00:34.0,Maya,Sandy (English (US)),180,What is that?
+FS02_MA_002,00:40.0,Maya,Sandy (English (US)),195,William, move!
+FS02_WI_001,00:45.0,William,Junior,185,Maya!
+FS02_WI_002,00:50.0,William,Junior,175,No. No, no, no.
+FS02_NA_001,00:52.7,Narrator,Daniel,165,Every student in the room had stopped. Everyone except William.
+FS03_WI_001,01:03.0,William,Junior,180,Hello?
+FS03_WI_002,01:10.0,William,Junior,178,Can you hear me?
+FS03_IN_001,01:17.5,Intercom,Fred,165,Subject is awake. Secure the building.
+FS03_WI_003,01:22.2,William,Junior,175,Subject?
+FS04_AG_001,01:33.0,Lead Agent,Daniel,155,Confirm scan.
+FS04_A2_001,01:36.2,Agent 2,Eddy (English (UK)),165,One awake subject. Moving east.
+FS04_IN_001,01:42.0,Intercom,Fred,160,Do not damage the others. Recover the awake subject.
+FS04_WI_001,01:44.0,William,Junior,175,Recover?
+FS04_AG_002,01:39.5,Lead Agent,Daniel,155,William. We know you can hear us.
+FS04_AG_003,01:43.2,Lead Agent,Daniel,160,There.
+FS05_A2_001,01:57.0,Agent 2,Eddy (English (UK)),165,Signal says he's close.
+FS05_AG_001,02:01.0,Lead Agent,Daniel,155,Spread out. Quietly.
+FS05_WI_001,02:10.5,William,Junior,178,Come on. Move.
+FS05_A2_002,02:15.0,Agent 2,Eddy (English (UK)),170,Movement.
+FS05_AG_002,02:22.0,Lead Agent,Daniel,150,He is learning.
+FS06_WI_001,02:35.5,William,Junior,180,Don't look back. Don't look back.
+FS06_AG_001,02:49.0,Lead Agent,Daniel,155,Cut him off at the stage.
+FS06_WI_002,02:58.0,William,Junior,180,Okay. Up is good.
+FS06_AG_002,03:02.0,Lead Agent,Daniel,150,William, listen carefully. You are not in trouble.
+FS06_WI_003,03:06.0,William,Junior,180,Then why are you chasing me?
+FS06_AG_003,03:10.0,Lead Agent,Daniel,150,Because you are important.
+FS06_WI_004,03:13.0,William,Junior,185,I don't want to be important!
+FS07_NA_001,03:17.0,Narrator,Daniel,160,The closer he got to the science wing, the stronger the pulse became.
+FS07_WI_001,03:27.0,William,Junior,178,Not now.
+FS08_WI_001,03:44.0,William,Junior,175,What did they do to our school?
+FS08_DR_001,04:01.0,Director,Samantha,165,Hello, William.
+FS08_WI_002,04:05.0,William,Junior,180,Who are you?
+FS08_DR_002,04:09.0,Director,Samantha,160,Someone who has been looking for a student like you for a very long time.
+FS08_WI_003,04:16.0,William,Junior,178,Why is everyone frozen?
+FS08_DR_003,04:21.0,Director,Samantha,160,Paused. Not frozen. There is a difference.
+FS08_WI_004,04:26.0,William,Junior,175,Not to them.
+FS08_DR_004,04:31.0,Director,Samantha,158,Your nervous system resisted the field. That makes you rare.
+FS08_DR_005,04:38.0,Director,Samantha,150,And useful.
+FS09_AG_001,04:42.5,Lead Agent,Daniel,152,Step away from the core.
+FS09_WI_001,04:46.5,William,Junior,170,No.
+FS09_AG_002,04:58.0,Lead Agent,Daniel,158,Stop him!
+FS09_DR_001,04:50.0,Director,Samantha,158,William, do not do this.
+FS09_WI_002,04:53.0,William,Junior,180,You started it.
+FS10_AG_001,05:00.0,Lead Agent,Daniel,155,Secure him.
+FS10_DR_001,05:04.5,Director,Samantha,155,Do not fight it.
+FS10_NA_001,05:11.0,Narrator,Daniel,158,His body stopped listening. But one finger moved.
+FS10_WI_001,05:17.0,William,Junior,165,Move.
+FS10_DR_002,05:23.0,Director,Samantha,170,William!
+FS11_MR_001,05:28.5,Mr. Reyes,Daniel,178,-if we track where it goes.
+FS11_MR_002,05:31.5,Mr. Reyes,Daniel,175,Where did William go?
+FS11_WI_001,05:34.0,William,Junior,165,I was awake.
+FS11_JO_001,05:35.5,Jordan,Eddy (English (US)),180,You okay? You look like you saw a ghost.
+FS11_WI_002,05:37.2,William,Junior,170,Something like that.
+FS11_MA_001,05:38.0,Maya,Sandy (English (US)),180,You coming to science?
+FS11_NA_001,05:38.8,Narrator,Daniel,155,No one remembered the blue light. No one remembered the agents.
+FS11_NA_002,05:39.8,Narrator,Daniel,155,But someone remembered him.

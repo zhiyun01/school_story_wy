@@ -1,0 +1,11 @@
+line_id,start_time,end_time,character,voice_direction,text
+P01_MR_001,00:00.8,00:04.8,Mr. Reyes,"Warm teacher voice, mid-lesson","Energy does not disappear. It changes form. So if we track where it goes-"
+P02_WI_001,00:07.0,00:09.0,William,"Curious, uneasy fifth-grade boy","Did anyone else hear that?"
+P03_JO_001,00:10.5,00:12.5,Jordan,"Friendly teasing, casual","Hear what? Your brain loading?"
+P03_MA_001,00:13.2,00:15.5,Maya,"Observant, suddenly concerned","Wait. No, he's right."
+P05_WI_001,00:22.0,00:23.5,William,"Worried, calling to teacher","Mr. Reyes?"
+P05_JO_001,00:24.0,00:26.0,Jordan,"Nervous, joke gone","Okay. That's not funny."
+P06_MA_001,00:30.5,00:32.0,Maya,"Scared whisper","What is that?"
+P07_MA_001,00:38.0,00:39.4,Maya,"Urgent warning","William, move!"
+P09_WI_001,00:49.5,00:52.0,William,"Panicked, quiet, trying not to fall apart","No. No, no, no."
+P09_NA_001,00:52.8,00:54.8,Narrator,"Adult male, calm cinematic, not robotic","Everyone except William."

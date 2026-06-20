@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subject Awake - Animated Story</title>
+  <style>
+    :root {
+      --ink: #f7fbff;
+      --muted: #b9c9dc;
+      --blue: #4bb6ff;
+      --dark: #07101f;
+      --panel: rgba(5, 12, 24, 0.76);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: var(--dark);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .stage {
+      position: fixed;
+      inset: 0;
+      background: #07101f;
+    }
+
+    .scene {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      animation: sceneFade 72s linear infinite;
+    }
+
+    .scene img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.06);
+      animation: slowDrift 12s ease-in-out infinite;
+      filter: saturate(1.02) contrast(1.03);
+    }
+
+    .scene::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(75, 182, 255, 0.22), transparent 28%),
+        linear-gradient(90deg, rgba(6, 11, 24, 0.66), transparent 48%, rgba(6, 11, 24, 0.2));
+      opacity: 0.82;
+      pointer-events: none;
+      animation: bluePulse 3.6s ease-in-out infinite;
+    }
+
+    .scene:nth-child(1) { animation-delay: 0s; }
+    .scene:nth-child(2) { animation-delay: 12s; }
+    .scene:nth-child(3) { animation-delay: 24s; }
+    .scene:nth-child(4) { animation-delay: 36s; }
+    .scene:nth-child(5) { animation-delay: 48s; }
+    .scene:nth-child(6) { animation-delay: 60s; }
+
+    .scene:nth-child(2) img,
+    .scene:nth-child(4) img {
+      animation-name: slowPush;
+    }
+
+    .scene:nth-child(3) img {
+      animation-name: actionSlide;
+    }
+
+    .scene:nth-child(5)::after {
+      background:
+        radial-gradient(circle at 50% 48%, rgba(75, 182, 255, 0.48), transparent 30%),
+        linear-gradient(90deg, rgba(6, 11, 24, 0.72), transparent 58%);
+    }
+
+    .caption {
+      position: absolute;
+      left: clamp(18px, 5vw, 72px);
+      bottom: clamp(22px, 7vh, 76px);
+      width: min(680px, calc(100% - 36px));
+      padding: 22px 24px;
+      border-left: 4px solid var(--blue);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.34);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      transform: translateY(18px);
+      animation: captionFade 72s linear infinite;
+    }
+
+    .scene:nth-child(1) .caption { animation-delay: 0s; }
+    .scene:nth-child(2) .caption { animation-delay: 12s; }
+    .scene:nth-child(3) .caption { animation-delay: 24s; }
+    .scene:nth-child(4) .caption { animation-delay: 36s; }
+    .scene:nth-child(5) .caption { animation-delay: 48s; }
+    .scene:nth-child(6) .caption { animation-delay: 60s; }
+
+    .caption h1,
+    .caption h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.5rem, 4vw, 3rem);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .caption p {
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.4vw, 1.3rem);
+      line-height: 1.45;
+    }
+
+    .controls {
+      position: fixed;
+      right: 18px;
+      top: 18px;
+      display: flex;
+      gap: 8px;
+      z-index: 5;
+    }
+
+    .controls a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 13px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 8px;
+      background: rgba(5, 12, 24, 0.62);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.9rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .progress {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      z-index: 5;
+    }
+
+    .progress span {
+      display: block;
+      width: 100%;
+      height: 100%;
+      transform-origin: left;
+      background: var(--blue);
+      animation: progress 72s linear infinite;
+    }
+
+    @keyframes sceneFade {
+      0%, 100% { opacity: 0; }
+      1.5%, 15% { opacity: 1; }
+      16.6% { opacity: 0; }
+    }
+
+    @keyframes captionFade {
+      0%, 100% { opacity: 0; transform: translateY(18px); }
+      2.4%, 13.5% { opacity: 1; transform: translateY(0); }
+      16.6% { opacity: 0; transform: translateY(-10px); }
+    }
+
+    @keyframes slowDrift {
+      0% { transform: scale(1.06) translate3d(-1%, 0, 0); }
+      100% { transform: scale(1.12) translate3d(1%, -1%, 0); }
+    }
+
+    @keyframes slowPush {
+      0% { transform: scale(1.03) translate3d(0, 0, 0); }
+      100% { transform: scale(1.15) translate3d(-2%, 0, 0); }
+    }
+
+    @keyframes actionSlide {
+      0% { transform: scale(1.12) translate3d(2%, 0, 0); }
+      100% { transform: scale(1.16) translate3d(-2%, -1%, 0); }
+    }
+
+    @keyframes bluePulse {
+      0%, 100% { opacity: 0.66; }
+      50% { opacity: 0.95; }
+    }
+
+    @keyframes progress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scene,
+      .scene img,
+      .scene::after,
+      .caption,
+      .progress span {
+        animation-duration: 1ms;
+        animation-iteration-count: 1;
+      }
+
+      .scene:first-child,
+      .scene:first-child .caption {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="stage" aria-label="Animated story scenes">
+    <section class="scene">
+      <img src="scenes/scene_01_classroom_freeze.png" alt="William's science class freezes as a blue pulse enters the room.">
+      <div class="caption">
+        <h1>Subject Awake</h1>
+        <p>The room goes quiet. Mr. Reyes stops mid-sentence. Then the whole class begins to freeze.</p>
+      </div>
+    </section>
+
+    <section class="scene">
+      <img src="scenes/scene_02_hallway_agents.png" alt="William sees frozen students in the hallway while agents enter the school.">
+      <div class="caption">
+        <h2>The Building Locks Down</h2>
+        <p>William is the only one still moving, and the agents outside already know he is awake.</p>
+      </div>
+    </section>
+
+    <section class="scene">
+      <img src="scenes/scene_03_cafeteria_chase.png" alt="William throws a tray in the cafeteria to distract two agents.">
+      <div class="caption">
+        <h2>Cafeteria Chase</h2>
+        <p>With every blue pulse, William gets weaker. He has to use the frozen cafeteria as cover.</p>
+      </div>
+    </section>
+
+    <section class="scene">
+      <img src="scenes/scene_04_catwalk_escape.png" alt="William climbs the auditorium catwalk while agents fire a blue beam below.">
+      <div class="caption">
+        <h2>Above the Gym</h2>
+        <p>The agents close in, but the science wing is still ahead, glowing with the source of the pulse.</p>
+      </div>
+    </section>
+
+    <section class="scene">
+      <img src="scenes/scene_05_lab_reveal.png" alt="William discovers the glowing machine and the director on the monitor.">
+      <div class="caption">
+        <h2>The Test</h2>
+        <p>The machine is scanning the school for anyone who can resist. William is the match.</p>
+      </div>
+    </section>
+
+    <section class="scene">
+      <img src="scenes/scene_06_locker_note.png" alt="William finds a note by his locker the next morning.">
+      <div class="caption">
+        <h2>The Message</h2>
+        <p>The school wakes up. No one remembers the blue light, except William, and someone else.</p>
+      </div>
+    </section>
+  </div>
+
+  <nav class="controls" aria-label="Story links">
+    <a href="story.html">Read story</a>
+  </nav>
+  <div class="progress" aria-hidden="true"><span></span></div>
+</body>
+</html>
